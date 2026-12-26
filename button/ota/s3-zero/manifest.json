@@ -1,9 +1,9 @@
 {
   "model": "s3-zero-4m2m",
-  "path": "/clicker-1000003.bin",
+  "path": "/clicker-1000006.bin",
   "schema": 1,
-  "sha256": "a57f1a110448bc662a26b81db88ef05601ed57f577f745eb662b42b49b843650",
-  "size": 1214672,
-  "version": 1000003,
-  "signature": "Eq6EajPHi4zemCpGJk1mKLQAWfII9IUuWhV4t39SWa3WCbxDdcBylLl5+ZAzEtPTBQfQjh2lyAqSih9b+E75hz8DuUL9USdrZbG53vuGBmHSxZm12LzFgIqR9k+MAvQG8P6gQRghUN4MnLwgltbz8er/1+XfxqX5Psjo6tsINZU/QiCiDBmrb4rozeqN8zlfB9UDZfyjivgUSKW1micix5+kc2tbSarH7PWTFNqhc92ujo82QVyP4iuYFw7dvJ9OP8uGPirNikRWhn21LYpMxMvI+bDfzvrgOKVd5dMUNY5flB4bcw6oaVuNacOKaLnPi1IX4JfumkD8hGfcKkIiBNbaPnVMonPbMAunJpmM6tefpanXiwZ6RGYQtGfMWo5KMlZ0Xw9xqn0oP+pEwf9eBjVw5rHL+D9lAlVGy+WBNgzvqwyysx9KSyxFb9xobYV2Akc/mtYlLUrRcQCqZ6o20VM3kOmA+7v2NfwVicAzxIb20a0kqoRVSTOXuipX1iRa"
+  "sha256": "83ac339d5c5e5ced473a5962839e57d886431308d79204840502bfdf4ad46e8f",
+  "size": 1215408,
+  "version": 1000006,
+  "signature": "pY1xDtZzlGF+YGJGL8LbYT81SJaw37jFd3B3BwWxRvwEU2nl7hlbhCf26wKYPbphd6Y8838PwsqijlXBNOxbRLxmyVo/I7MIxm8w+IRhEcXoSPXj0HJPHCc+AelK84ipwHISKVF1BbG5uttPdcsdvD+UMoQzcQ2+2NDCDRfHtalOQdWxXEjL5fJ/08XOpVk5bFiWfI22MDohgIBuNAdnstjLzVCPB9G8knlaPcexfO/bhv8gmwEUHVh5C1OaL9lmyXQu1Oyu7Be2JEErQHNkUcGAU7FL6QSrurPQ5OC4ssQo2qTf+Quqx+N96yJ3J1DCkXDXd+ypjRwDY08ZrFzKLPhN6OHnjATFVFS0Xe0hmaC354wY3sbh205b+PLbQRAZugjjyvH5jOL8QF50T+wowtmldhyHAUwUqSjfixEILrYx9hMFHg7uPiYXG+I9myUpKQakunf/mZtFxAUHp9ZQKef0BPJ1+6JJjKw0dVid2X2BEjeHiEeDKM4zARkn7y0X"
 }
